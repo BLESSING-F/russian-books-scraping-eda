@@ -1,0 +1,5 @@
+# Packages imported by the notebooks (versions used for the saved run of notebooks/books_analysis.ipynb).
+pandas==3.1.2
+matplotlib==3.11.2
+requests==2.34.2
+beautifulsoup4==4.15.0

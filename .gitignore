@@ -1,0 +1,8 @@
+# Files the notebooks write when run
+*_cleaned.csv
+loveread_books_data.csv
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.venv/
